@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texte Menu com CSS</title>
+    <style>
+        div#topo {
+            border: 1px solid black;
+            background-color: lightgray;
+            width: 200px;
+        }
+
+        div#topo > div#menu {
+            display: none;
+        }
+
+        div#topo:hover > div#menu {
+            display: block;
+        }
+/*
+        div#menu > div#bolos {
+            display: none;
+        }
+
+        div#menu:hover > div#bolos {
+            display: block;
+        }
+*/
+        p#menuimagem > div#bolos {
+            display: none;
+        }
+
+        p#menuimagem:hover > div#bolos {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="topo">
+        <p>
+            MENU
+        </p>
+        <div id="menu">
+            <p>HOME</p>
+            <p id="menuimagem">IMAGENS</p>
+            <div id="bolos">
+                <p>Bolo de chocolate</p>
+                <p>Bolo de laranja</p>
+                <p>Bolo de Cenoura</p>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
